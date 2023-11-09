@@ -1,4 +1,4 @@
-# Welcome to my wiki: A Digital Canvas of Imagination!
+# Welcome to my wiki!
 ***
 Step into my captivating realm, where creativity knows no limits and artistry finds its voice. This wiki is your backstage pass to my world of innovative designs.
 
