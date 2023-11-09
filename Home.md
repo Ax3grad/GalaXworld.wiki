@@ -8,6 +8,4 @@ Step into my captivating realm, where creativity knows no limits and artistry fi
 - **Let's Chat or Collaborate**: Have an idea in mind? Want to discuss a project or explore collaboration opportunities? Feel free to reach out for a chat or to hire.
 
 ***
-
-Enmanuel
->My [website](https://galaxworld.xyz)
+ [website](https://galaxworld.xyz)
